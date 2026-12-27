@@ -14,6 +14,13 @@ Everything runs with your own permissions in Workledge Groupware. The assistant 
 
 You need a Workledge Groupware account: https://groupware.workledge.ai
 
+## Try it
+
+- "What is waiting for me in Groupware?" lists the requests waiting for your approval, new announcements and upcoming company events.
+- "Add an all-hands meeting to the company calendar next Monday, 15:00 to 16:00." adds the event, or submits it for approval if your company requires one.
+- "Show me the request that is waiting for my approval." shows the whole request on a card. You approve it yourself, with the button on the card or on the screen.
+- "What does our purchasing policy say about buying a laptop?" finds the policy page and answers from it.
+
 ## Install
 
 In Claude Code:
@@ -23,6 +30,12 @@ In Claude Code:
 ```
 
 Then sign in to Workledge Groupware when Claude asks you to connect.
+
+## If something does not work
+
+- "This organization is not using Groupware yet": an admin of your company starts it at https://groupware.workledge.ai. You do not need to connect again after that.
+- You connected the wrong account or company: disconnect the connector in Claude, then connect again and choose the right one.
+- Anything else, including security reports: contact@workledge.ai
 
 Support: contact@workledge.ai / Privacy: https://app.workledge.ai/privacy/en
 
