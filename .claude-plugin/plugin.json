@@ -1,5 +1,6 @@
 {
   "name": "workledge-groupware",
+  "displayName": "Workledge Groupware",
   "version": "1.0.0",
   "description": "Company announcements, calendar, policies, requests and people directory in Workledge Groupware, used from your AI assistant.",
   "author": {
