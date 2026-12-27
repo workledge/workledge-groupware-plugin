@@ -1,0 +1,15 @@
+{
+  "name": "workledge",
+  "description": "Plugins by Workledge.",
+  "owner": {
+    "name": "Workledge",
+    "email": "contact@workledge.ai"
+  },
+  "plugins": [
+    {
+      "name": "workledge-groupware",
+      "source": "./",
+      "description": "Company announcements, calendar, policies, requests and people directory in Workledge Groupware, used from your AI assistant."
+    }
+  ]
+}

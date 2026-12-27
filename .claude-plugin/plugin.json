@@ -1,0 +1,27 @@
+{
+  "name": "workledge-groupware",
+  "version": "1.0.0",
+  "description": "Company announcements, calendar, policies, requests and people directory in Workledge Groupware, used from your AI assistant.",
+  "author": {
+    "name": "Workledge",
+    "email": "contact@workledge.ai",
+    "url": "https://workledge.ai"
+  },
+  "homepage": "https://groupware.workledge.ai",
+  "license": "MIT",
+  "keywords": [
+    "groupware",
+    "announcements",
+    "calendar",
+    "requests",
+    "approval",
+    "policies"
+  ],
+  "privacyPolicyUrl": "https://app.workledge.ai/privacy/en",
+  "mcpServers": {
+    "groupware": {
+      "type": "http",
+      "url": "https://groupware-mcp.workledge.ai/mcp"
+    }
+  }
+}
