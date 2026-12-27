@@ -18,7 +18,7 @@ description: Writes, corrects and looks up company announcements in Workledge Gr
 1. Settle what people need to know: what, who it is for, from when, what they have to do and by when, and who to ask.
 2. `search` for an announcement of the same thing. If there is one, correct it. An announcement of the same yearly event is a good starting point for the text, but check every date in it.
 3. Write it short: the point and what to do in the first two lines, the details after that. If the rule is written in a policy or a manual, point to it and do not copy it.
-4. Show the subject, the text and the due date, and get a yes. Everyone in the company sees it, so check that nothing personal or not yet public is in it.
+4. Show the subject, the text and the due date, and wait for a yes. Being asked to do it is not that yes, even when the request had every detail: the user has not seen the parts you filled in, and once sent it is with the approver. Everyone in the company sees it, so check that nothing personal or not yet public is in it.
 5. Post it with `groupware_save_post` (`kind` is `notice`).
 6. If it has a date the company should see on the calendar, offer to add it with `groupware_save_event`.
 

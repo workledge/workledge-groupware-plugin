@@ -15,7 +15,7 @@ Many questions are already answered in a policy, a manual or the FAQ. Look there
 2. If it is not there, say so and offer to send a question.
 3. Call `groupware_submit_form` with nothing in it, choose the type that is for questions, and call it again with `form` to see its fields and who can receive it.
 4. Write the question so that it can be answered in one reply: what the user wants to know, their situation, what they already checked, and by when they need it. Leave out personal details that are not needed.
-5. Show the text and who it goes to, get a yes, and send it. Give the url.
+5. Show the text and who it goes to, and wait for a yes. Being asked to do it is not that yes, even when the request had every detail: the user has not seen the parts you filled in, and once sent it is with the person it is addressed to. Then send it and give the url.
 
 ## See whether an answer has come
 

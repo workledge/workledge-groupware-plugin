@@ -20,13 +20,15 @@ The company calendar is seen by everyone in the company. Personal appointments d
 1. Settle the date and what it is. Turn "next Monday" into a date and say it back. The type is a closing day, a holiday, an event or a deadline.
 2. `search` for the same event first. If it is already there, change that one.
 3. An entry has one date. For something that lasts several days, ask whether to add one entry per day or one entry on the first day with the period in the note.
-4. Send it with `groupware_save_event`.
+4. Show the date with its day of the week, the name, the type and the note, and wait for a yes. Being asked to do it is not that yes, even when the request had every detail: the user has not seen the parts you filled in, and once sent it is with the approver.
+5. Send it with `groupware_save_event`.
 
 ## Move or cancel an event
 
 1. Find it with `search` and read it with `fetch`, so that you have the right one. Company events often share a name from year to year.
 2. To move it, pass its id and only what changes. To cancel it, pass its id with `delete`, and only when the user asked for that.
-3. If people have already been told about it, offer to prepare an announcement of the change.
+3. Show what changes, before and after, or the event you will cancel, and wait for a yes.
+4. If people have already been told about it, offer to prepare an announcement of the change.
 
 ## After sending
 

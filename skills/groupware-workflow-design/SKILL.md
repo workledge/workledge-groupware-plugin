@@ -21,7 +21,7 @@ A type decides what people fill in and who looks at it. Everyone who submits it 
    - **The rule**: what people need to know that the form cannot show, such as when a request is needed, limits, what to attach, and exceptions.
 4. Check whether a page already has the rule (`search`, then `fetch`), and point out anything that does not match.
 5. Check group names and people with `search`. Do not invent one.
-6. Show the whole type in plain words and get a clear yes:
+6. Show the whole type in plain words, with the parts you decided (which fields are required, who can submit), and wait for a clear yes. Being asked to do it is not that yes, even when the request had every detail: the user has not seen the parts you filled in, and once sent it is with the approver. For example:
 
    > **Purchase request**
    > Fields: item (required), amount (required), reason

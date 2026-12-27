@@ -16,7 +16,7 @@ You prepare and submit. The person approves with the button on the card from `gr
 3. Fill in what the user has already told you. Ask for the rest in one message, including what the rule asks for. Do not guess amounts, dates or reasons.
 4. If the request does not match the rule, say what and give the title of the page before you submit. The user decides whether to change it. If they go ahead, suggest writing the reason in the request, because the approver will ask.
 5. If the user picks the approver, show the candidates and let them choose.
-6. Show the content, get a yes, and submit. Say who looks at it next and give the url.
+6. Show every field and who approves it, and wait for a yes. Being asked to do it is not that yes, even when the request had every detail: the user has not seen the parts you filled in, and once sent it is with the approver. Then submit. Say who looks at it next and give the url.
 
 ## See where a request stands
 
