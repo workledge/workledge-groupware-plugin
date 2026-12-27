@@ -14,6 +14,8 @@ Everything runs with your own permissions in Workledge Groupware. The assistant 
 
 You need a Workledge Groupware account: https://groupware.workledge.ai
 
+How to connect and what to ask: https://groupware.workledge.ai/guide/groupware/en
+
 ## Try it
 
 - "What is waiting for me in Groupware?" lists the requests waiting for your approval, new announcements and upcoming company events.

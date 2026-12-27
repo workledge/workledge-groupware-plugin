@@ -33,6 +33,6 @@ description: Finds, writes and revises company policies, manuals and FAQs in Wor
 ## After sending
 
 - `applied`: it is live.
-- `pending`: people still see the old text. Say whose approval it is waiting for and give the url.
+- `pending`: people still see the old text. Say whose approval it is waiting for and give the url. If the reply says that the user can approve it, show it with `groupware_show_request`, so they can approve on the card without leaving the chat.
 - Sent back: read the comment, settle the fix with the user, and send it again with the same id (`request:…`).
 - Remove a page only when the user asks for that page.

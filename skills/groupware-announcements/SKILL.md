@@ -30,5 +30,5 @@ description: Writes, corrects and looks up company announcements in Workledge Gr
 ## After sending
 
 - `applied`: it is posted.
-- `pending`: nobody sees it yet. Say whose approval it is waiting for and give the url. If the date is near, say so.
+- `pending`: nobody sees it yet. Say whose approval it is waiting for and give the url. If the reply says that the user can approve it, show it with `groupware_show_request`, so they can approve on the card without leaving the chat. If the date is near, say so.
 - Sent back: read the comment, settle the fix with the user, and send it again with the same id (`request:…`).
