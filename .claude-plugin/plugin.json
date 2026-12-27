@@ -20,7 +20,7 @@
   ],
   "privacyPolicyUrl": "https://app.workledge.ai/privacy/en",
   "mcpServers": {
-    "workledge-groupware": {
+    "WorkledgeGroupware": {
       "type": "http",
       "url": "https://groupware-mcp.workledge.ai/mcp"
     }
