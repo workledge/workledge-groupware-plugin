@@ -33,5 +33,5 @@ The company calendar is seen by everyone in the company. Personal appointments d
 ## After sending
 
 - `applied`: it is on the calendar.
-- `pending`: it is not on the calendar yet. Say whose approval it is waiting for and give the url. If the reply says that the user can approve it, show it with `groupware_show_request`, so they can approve on the card without leaving the chat.
+- `pending`: it is not on the calendar yet. Say whose approval it is waiting for and give the url. If the reply says that the user can approve it in this chat, show it with `groupware_show_request`. If it says on the screen, point them to the url.
 - Sent back: read the comment, settle the fix with the user, and send it again with the same id (`request:…`).

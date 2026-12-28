@@ -30,7 +30,7 @@ A type decides what people fill in and who looks at it. Everyone who submits it 
    > Rule (page "Purchase requests: rule"): needed from 10,000 yen. Attach a quote from 100,000 yen.
 
 7. Call `groupware_save_form` once, with the title of the rule's page in the description, so that whoever submits can find it. Take the names to use inside `values` from that tool's description.
-8. Say whether people can use it now, or whose approval it is waiting for, and give the url. If the reply says that the user can approve it, show it with `groupware_show_request`, so they can approve on the card without leaving the chat.
+8. Say whether people can use it now, or whose approval it is waiting for, and give the url. If the reply says that the user can approve it in this chat, show it with `groupware_show_request`. If it says on the screen, point them to the url.
 
 ## Write down the rule
 

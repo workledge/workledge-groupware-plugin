@@ -1,14 +1,18 @@
 {
   "name": "workledge-groupware",
   "displayName": "Workledge Groupware",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Company announcements, calendar, policies, requests and people directory in Workledge Groupware, used from your AI assistant.",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Workledge",
     "email": "contact@workledge.ai",
     "url": "https://workledge.ai"
   },
   "homepage": "https://groupware.workledge.ai",
+  "documentationUrl": "https://groupware.workledge.ai/guide/groupware/en",
+  "supportUrl": "https://groupware.workledge.ai/guide/groupware/en",
+  "termsOfServiceUrl": "https://app.workledge.ai/terms/en",
   "license": "MIT",
   "keywords": [
     "groupware",
