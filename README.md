@@ -12,9 +12,7 @@ Connects an AI assistant to Workledge Groupware (announcements, the company cale
 
 Everything runs with your own permissions in Workledge Groupware. The assistant can prepare and submit; approving, sending back and answering are done by people, on the screen or, for an approval, with the button on the card in the chat.
 
-You need a Workledge Groupware account: https://groupware.workledge.ai
-
-How to connect and what to ask: https://groupware.workledge.ai/guide/groupware/en
+You need a Workledge Groupware account. The website, the guide, the privacy policy and the terms are linked from this plugin's listing in the directory.
 
 ## Try it
 
@@ -23,22 +21,14 @@ How to connect and what to ask: https://groupware.workledge.ai/guide/groupware/e
 - "Show me the request that is waiting for my approval." shows the whole request on a card. You approve it yourself, with the button on the card or on the screen.
 - "What does our purchasing policy say about buying a laptop?" finds the policy page and answers from it.
 
-## Install
+## Set up
 
-In Claude Code:
-
-```
-/plugin install workledge-groupware --marketplace workledge/workledge-groupware-plugin
-```
-
-Then sign in to Workledge Groupware when Claude asks you to connect.
+Add the plugin from the plugin directory in Claude, then sign in to Workledge Groupware when Claude asks you to connect.
 
 ## If something does not work
 
-- "This organization is not using Groupware yet": an admin of your company starts it at https://groupware.workledge.ai. You do not need to connect again after that.
+- "This organization is not using Groupware yet": an admin of your company starts it on the Workledge Groupware website. You do not need to connect again after that.
 - You connected the wrong account or company: disconnect the connector in Claude, then connect again and choose the right one.
-- Anything else, including security reports: contact@workledge.ai
+- Anything else, including security reports: write to Workledge support. The address is on the guide page and in the author details of this plugin.
 
-Support: contact@workledge.ai / Privacy: https://app.workledge.ai/privacy/en
-
-The files in this plugin are under the MIT License. The Workledge Groupware service itself is provided under its own terms: https://app.workledge.ai/terms/en
+The files in this plugin are under the MIT License. The Workledge Groupware service itself is provided under its own terms.
