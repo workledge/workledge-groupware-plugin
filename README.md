@@ -1,6 +1,6 @@
 # Workledge Groupware plugin
 
-Connects an AI assistant to Workledge Groupware (announcements, the company calendar, policies and manuals, requests, questions and the people directory) and adds seven skills: one that looks across everything for you, and one for each part of the work.
+Connects an AI assistant to Workledge Groupware (announcements, the company calendar, policies and manuals, requests, questions and the people directory) and adds eight skills: one that looks across everything for you, and one for each part of the work.
 
 - `groupware-for-me`: pick out what concerns you from everything in Groupware
 - `groupware-calendar`: see, add, move or cancel company events
@@ -8,6 +8,7 @@ Connects an AI assistant to Workledge Groupware (announcements, the company cale
 - `groupware-workflow-design`: set up or change a type of request
 - `groupware-questions`: ask someone in the company, or prepare an answer
 - `groupware-policies`: find out what a company rule says, or write and revise one
+- `groupware-slides-and-pages`: make training slides, or a manual that is easy to look at
 - `groupware-announcements`: catch up on announcements, or write one
 
 Everything runs with your own permissions in Workledge Groupware. The assistant can prepare and submit; approving, sending back and answering are done by people, on the screen or, for an approval, with the button on the card in the chat.

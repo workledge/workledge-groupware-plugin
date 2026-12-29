@@ -1,7 +1,7 @@
 {
   "name": "workledge-groupware",
   "displayName": "Workledge Groupware",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Company announcements, calendar, policies, requests and people directory in Workledge Groupware, used from your AI assistant.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
@@ -23,7 +23,6 @@
     "approval",
     "policies"
   ],
-  "privacyPolicyUrl": "https://app.workledge.ai/privacy/en",
   "mcpServers": {
     "WorkledgeGroupware": {
       "type": "http",
